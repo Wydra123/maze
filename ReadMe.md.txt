@@ -1,0 +1,6 @@
+- labirynty tworza się, generują się wszystkie na smym poczatlu (wykonywanie trochę trwa)  
+- Wszystkie to prim 
+- JEST KURWA GLOBALNA OBRAMOWKA 
+- NAPRAWIONY PROBLEM Z WYJSCIEM, TERAZ WYJSCIUE JEST FAKTYCZNIE JEDNO 
+- kafelki sa zamknięte i maja wyjście na poziomej scinie 
+- już działa i jest jedna ścieżka 
